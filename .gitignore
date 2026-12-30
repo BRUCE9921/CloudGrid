@@ -1,0 +1,10 @@
+/target/
+*.pdb
+/out/
+
+/dist/
+/layout.json
+/Smooth/Data/
+*.exe
+*.log
+.env

@@ -1,0 +1,9 @@
+[general]
+language = "zh-cn"
+welcomed = true
+grid = true
+dock = true
+replace_taskbar = true
+
+[bar]
+edge = "bottom"

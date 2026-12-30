@@ -1,0 +1,66 @@
+{
+  "Size": 100,
+  "Groups": [
+    {
+      "Name": "AI 工作台",
+      "Keys": [],
+      "Tone": 0,
+      "Opacity": 70
+    },
+    {
+      "Name": "编程开发",
+      "Keys": [],
+      "Tone": 0,
+      "Opacity": 70
+    },
+    {
+      "Name": "嵌入式开发",
+      "Keys": [],
+      "Tone": 0,
+      "Opacity": 70
+    },
+    {
+      "Name": "电子设计",
+      "Keys": [],
+      "Tone": 0,
+      "Opacity": 70
+    },
+    {
+      "Name": "社交通讯",
+      "Keys": [],
+      "Tone": 0,
+      "Opacity": 70
+    },
+    {
+      "Name": "游戏娱乐",
+      "Keys": [],
+      "Tone": 0,
+      "Opacity": 70
+    },
+    {
+      "Name": "办公资料",
+      "Keys": [
+        "sys:20D04FE0-3AEA-1069-A2D8-08002B30309D",
+        "sys:645FF040-5081-101B-9F08-00AA002F954E"
+      ],
+      "Tone": 0,
+      "Opacity": 70
+    },
+    {
+      "Name": "系统工具",
+      "Keys": [
+        "sys:5399E694-6CE5-4D6C-8FCE-1D8870FDCBA0"
+      ],
+      "Tone": 0,
+      "Opacity": 70
+    },
+    {
+      "Name": "待整理",
+      "Keys": [],
+      "Tone": 0,
+      "Opacity": 70
+    }
+  ],
+  "Repairs": {},
+  "Added": []
+}
